@@ -1,6 +1,8 @@
 Welcome to the Aivika wiki!
 
-Aivika is a multi-paradigm simulation library written in Haskell. It is mainly focused on modeling and simulation of systems using the following paradigms:
+# Introduction
+
+**Aivika** is a multi-paradigm simulation library written in Haskell. It is mainly focused on modeling and simulation of dynamic systems using the following paradigms:
 
 * discrete event simulation (event-oriented, process-oriented, activity-oriented);
 * system dynamics (ordinary differential and difference equations);
@@ -8,6 +10,32 @@ Aivika is a multi-paradigm simulation library written in Haskell. It is mainly f
 
 It has additional packages that allow automating the simulation experiments, saving the results in CSV files and plotting the charts.
 
+# Documentation
+
 The PDF documentation for Aivika v1.3 is available here:
 
 [Aivika: Creating a Simulation Library based on Functional Programming] (pdf/aivika-simulation.pdf)
+
+# Installation
+
+To install Aivika on OS X, Linux and MS Windows, the easiest way is to use the recent stable version from the Hackage DB repository with help of Haskell Platform:
+
+`$ cabal update`
+
+`$ cabal install aivika`
+
+`$ cabal install aivika-experiment`
+
+`$ cabal install aivika-experiment-chart`
+
+`$ cabal install aivika-experiment-diagrams`
+
+The first package is a simulation library. The second one represents a platform for running automated simulation experiments, when the simulation results are exported in the HTML file, which can be then observed in your favorite Internet browser. The third package allows plotting charts when running such experiments. The fourth one can render the charts with help of the `Chart-diagrams` package.
+
+The first three packages have examples. Probably, the most interesting and illustrative examples are contained in the `aivika-experiment-chart` package.
+
+There is also another renderer that uses the `Chart-cairo` library: 
+
+`$ cabal install aivika-experiment-cairo`
+
+In my personal opinion this renderer creates more beautiful charts. Moreover, they have a significantly less size as they can be saved in the PNG format. This renderer consumes less memory and usually works faster, but it depends on the Linux-oriented `cairo` library, which is not ideally suited to OS X and especially MS Windows.
