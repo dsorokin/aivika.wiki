@@ -18,7 +18,7 @@ The PDF documentation for Aivika v1.3 is available here:
 
 # Installation
 
-To install Aivika on OS X, Linux and MS Windows, the easiest way is to use the recent stable version from the Hackage DB repository with help of Haskell Platform:
+To install Aivika on OS X, Linux and MS Windows, the easiest way is to use the recent stable version from the [Hackage DB](http://hackage.haskell.org) repository with help of [Haskell Platform](http://www.haskell.org/platform/):
 
 `$ cabal update`
 
