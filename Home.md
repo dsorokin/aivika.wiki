@@ -22,20 +22,20 @@ To install Aivika on OS X, Linux and MS Windows, the easiest way is to use the r
 
 `$ cabal update`
 
-`$ cabal install aivika`
+`$ cabal install aivika aivika-experiment aivika-experiment-chart aivika-experiment-diagrams`
 
-`$ cabal install aivika-experiment`
-
-`$ cabal install aivika-experiment-chart`
-
-`$ cabal install aivika-experiment-diagrams`
+By some reason, all enumerated packages must be installed simultaneously on a new Haskell Platform 2014.2.0.0; otherwise, there can be some strange errors after installation. Probably, it is related to the fact that they changed the build system in a new platform.
 
 The first package is a simulation library. The second one represents a platform for running automated simulation experiments, when the simulation results are exported in the HTML file, which can be then observed in your favorite Internet browser. The third package allows plotting charts when running such experiments. The fourth one can render the charts with help of the `Chart-diagrams` package.
 
 The first three packages have examples. Probably, the most interesting and illustrative examples are contained in the `aivika-experiment-chart` package.
 
-There is also another renderer that uses the `Chart-cairo` library: 
+There is also another renderer that uses the `Chart-cairo` library. Then the installation commands look differently:
 
-`$ cabal install aivika-experiment-cairo`
+`$ cabal update`
 
-In my personal opinion this renderer creates more beautiful charts. Moreover, they have a significantly less size as they can be saved in the PNG format. This renderer consumes less memory and usually works faster, but it depends on the Linux-oriented `cairo` library, which is not ideally suited to OS X and especially MS Windows.
+`$ cabal install gtk2hs-buildtools`
+
+`$ cabal install aivika aivika-experiment aivika-experiment-chart aivika-experiment-diagrams aivika-experiment-cairo`
+
+In my personal opinion the last renderer creates more beautiful charts. Moreover, they have a significantly less size as they can be saved in the PNG format. This renderer consumes less memory and usually works faster, but it depends on the Linux-oriented `cairo` library, which is not ideally suited to OS X and especially MS Windows.
