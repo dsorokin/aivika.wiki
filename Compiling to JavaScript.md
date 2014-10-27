@@ -1,9 +1,10 @@
-
 # Compiling Aivika to JavaScript
 
 The Aivika package can be compiled to JavaScript with help of the [Haste](http://haste-lang.org) compiler. 
 
-It seems to be working except for one thing: when running the simulation, you should provide in specs a random number generator that would be compilable to JavaScript. The simplest one provided by the `SimpleGenerator` data constructor seems to be broken as it is based on the standard random number generator that probably calls a POSIX function, because of which we can see a strange error in the JavaScript console:
+It seems to be working except for one thing: when running the simulation, you should provide in specs a random number generator that would be compilable to JavaScript. 
+
+The simplest one provided by the `SimpleGenerator` data constructor seems to be broken as it is based on the standard random number generator that probably calls a POSIX function, because of which we can see a strange error in the JavaScript console:
 
 `Uncaught ReferenceError: gettimeofday is not defined`
 
