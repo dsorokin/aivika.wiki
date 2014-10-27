@@ -7,22 +7,14 @@ for the system of recursive diffential equations to provide the Sensitivity Anal
 
 The files are as follows
 
-* file [Model.hs] (examples/Financial/Model.hs) defines the simulation model;
+* [Model.hs] (examples/Financial/Model.hs) defines the simulation model;
 
-* file [Experiment.hs] (examples/Financial/Experiment.hs) defines the simulation experiment;
+* [Experiment.hs] (examples/Financial/Experiment.hs) defines the simulation experiment;
 
-* file [MainUsingCairo.hs] (examples/Financial/MainUsingCairo.hs) runs the simulation using the `Cairo` backend;
+* [MainUsingCairo.hs] (examples/Financial/MainUsingCairo.hs) runs the simulation using the `Cairo` backend;
 
-* file [MainUsingDiagrams.hs] (examples/Financial/MainUsingDiagrams.hs) runs the simulation using the `Diagrams` backend.
+* [MainUsingDiagrams.hs] (examples/Financial/MainUsingDiagrams.hs) runs the simulation using the `Diagrams` backend.
 
-To enable the parallel simulation, you should compile it with option `-threaded` and 
-then pass in other options `+RTS -N2 -RTS` to the executable if you have a dual core 
-processor without hyper-threading. Also you can increase the number of parallel threads 
-via option `-N` if you have a more modern processor.
+After launching one single run and 1000 multiple simulation runs, two complete HTML pages were generated. One of the deviation charts is attached below.
 
-When running the simulation with help of the `MainUsingCairo.hs` script, the following output
-HTML pages were received:
-
-* the results of single run at <examples/Financial/experiment/index.html>;
-
-* the results of [Monte-Carlo Simulation] (examples/Financial/experiment(2)/index.html).
+![Financial Chart](images/Financial Chart.png)
