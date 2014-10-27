@@ -14,7 +14,7 @@ It has additional packages that allow automating the simulation experiments, sav
 
 The PDF documentation for Aivika v2.0 is available here:
 
-[Aivika: Creating a Simulation Library based on Functional Programming] (pdf/aivika-simulation.pdf)
+[Aivika version 2.0: Creating a Simulation Library based on Functional Programming] (pdf/aivika-simulation.pdf)
 
 # Installation
 
