@@ -14,4 +14,6 @@ If your model does not use the random number generator at all but you must defin
 
 `specs = { .., spcGeneratorType = CustomGenerator01 $ return 0 }`
 
-This is obviously a temporary solution. But if your model does need a random number generator then it must be still provided. A possible solution would be to use some JavaScript library and call it from the mentioned `CustomGenerator01` constructor.
+This is obviously a temporary solution. 
+
+But if your model does need a random number generator then it must be still provided. A possible solution would be to use some JavaScript library and call it from the mentioned `CustomGenerator01` constructor, or write your own in Haskell with possibly predefined seed, or use another one that would be compiled to JavaScript.
