@@ -1,0 +1,110 @@
+<html><head><meta http-equiv='Content-Type' content='text/html; charset=utf-8' /><title>Financial Model (the Monte-Carlo simulation)</title><style type="text/css">
+* { margin: 0; padding: 0 }
+
+html {
+  background-color: white;
+  width: 100%;
+  height: 100%;
+}
+
+body {
+  background: white;
+  color: black;
+  text-align: left;
+  min-height: 100%;
+  position: relative;
+}
+
+p {
+  margin: 0.8em 0;
+}
+
+ul, ol {
+  margin: 0.8em 0 0.8em 2em;
+}
+
+dl {
+  margin: 0.8em 0;
+}
+
+dt {
+  font-weight: bold;
+}
+
+dd {
+  margin-left: 2em;
+}
+
+a { text-decoration: none; }
+a[href]:link { color: rgb(196,69,29); }
+a[href]:visited { color: rgb(171,105,84); }
+a[href]:hover { text-decoration:underline; }
+
+body {
+  font:13px/1.4 sans-serif;
+  *font-size:small; /* for IE */
+  *font:x-small; /* for IE in quirks mode */
+}
+
+h1 { font-size: 146.5%; /* 19pt */ } 
+h2 { font-size: 131%;   /* 17pt */ }
+h3 { font-size: 116%;   /* 15pt */ }
+h4 { font-size: 100%;   /* 13pt */ }
+h5 { font-size: 100%;   /* 13pt */ }
+
+select, input, button, textarea {
+  font:99% sans-serif;
+}
+
+table {
+  font-size:inherit;
+  font:100%;
+}
+
+pre, code, kbd, samp, tt, .src {
+  font-family:monospace;
+  *font-size:108%;
+  line-height: 124%;
+}
+
+.links, .link {
+  font-size: 85%; /* 11pt */
+}
+.info  {
+  font-size: 85%; /* 11pt */
+}
+
+.caption, h1, h2, h3, h4, h5, h6 { 
+  font-weight: bold;
+  color: rgb(78,98,114);
+  margin: 0.8em 0 0.4em;
+}
+
+* + h1, * + h2, * + h3, * + h4, * + h5, * + h6 {
+  margin-top: 2em;
+}
+
+h1 + h2, h2 + h3, h3 + h4, h4 + h5, h5 + h6 {
+  margin-top: inherit;
+}
+
+ul.links {
+  list-style: none;
+  text-align: left;
+  float: right;
+  display: inline-table;
+  margin: 0 0 0 1em;
+}
+
+ul.links li {
+  display: inline;
+  border-left: 1px solid #d5d5d5; 
+  white-space: nowrap;
+  padding: 0;
+}
+
+ul.links li a {
+  padding: 0.2em 0.5em;
+}
+</style>
+</head><body><h1>Financial Model (the Monte-Carlo simulation)</h1></h1><ul><li><a href="#id1">Experiment Specs</a></li><li><a href="#id2">Chart 1</a></li><li><a href="#id3">Chart 2</a></li><li><a href="#id4">Histogram 1</a></li><li><a href="#id5">Histogram 2</a></li><li><a href="#id6">Summary 1</a></li><li><a href="#id7">Summary 2</a></li></ul><br /><p>Financial Model (the Monte-Carlo simulation) as described in Vensim 5 Modeling Guide, Chapter Financial Modeling and Risk.</p><h3 id="id1">Experiment Specs</h3><p>It shows the experiment specs.</p><p><table frame='border' cellspacing='4' width='400'><tr><td colspan='2'><p align='center'>Experiment Specs</h4></td></tr><tr><td>start time</td><td>0.0</td></tr><tr><td>stop time</td><td>5.0</td></tr><tr><td>time step</td><td>1.5625e-2</td></tr><tr><td>run count</td><td>1000</td></tr><tr><td>integration method</td><td>the 4-th order Runge-Kutta</td></tr></table></p><h3 id="id2">Chart 1</h3><p>It shows the Deviation chart by rule 3-sigma.</p><p><img src="Chart%201.png" /></p><h3 id="id3">Chart 2</h3><p>It shows the Deviation chart by rule 3-sigma.</p><p><img src="Chart%202.png" /></p><h3 id="id4">Histogram 1</h3><p>It shows a histogram by data gathered in the final time points.</p><p><img src="Histogram%201.png" /></p><h3 id="id5">Histogram 2</h3><p>It shows a histogram by data gathered in the final time points.</p><p><img src="Histogram%202.png" /></p><h3 id="id6">Summary 1</h3><p>Statistics is gathered in final time points for all runs.</p><p><table frame='border' cellspacing='4' width='400'><tr><td colspan='2'><p align='center'>netIncome</h4></td></tr><tr><td>mean</td><td>536.7196873733437</td></tr><tr><td>deviation</td><td>155.7310794662038</td></tr><tr><td>minimum</td><td>165.15334923177505</td></tr><tr><td>maximum</td><td>944.678679283717</td></tr><tr><td>count</td><td>1000</td></tr></table></p><p><table frame='border' cellspacing='4' width='400'><tr><td colspan='2'><p align='center'>netCashFlow</h4></td></tr><tr><td>mean</td><td>574.6904289862989</td></tr><tr><td>deviation</td><td>155.63626256048863</td></tr><tr><td>minimum</td><td>207.5535511185027</td></tr><tr><td>maximum</td><td>978.6888676084147</td></tr><tr><td>count</td><td>1000</td></tr></table></p><h3 id="id7">Summary 2</h3><p>Statistics is gathered in final time points for all runs.</p><p><table frame='border' cellspacing='4' width='400'><tr><td colspan='2'><p align='center'>npvIncome</h4></td></tr><tr><td>mean</td><td>1253.9470226626734</td></tr><tr><td>deviation</td><td>439.0935666530444</td></tr><tr><td>minimum</td><td>222.74478002422256</td></tr><tr><td>maximum</td><td>2423.4989530759312</td></tr><tr><td>count</td><td>1000</td></tr></table></p><p><table frame='border' cellspacing='4' width='400'><tr><td colspan='2'><p align='center'>npvCashFlow</h4></td></tr><tr><td>mean</td><td>116.95620510748495</td></tr><tr><td>deviation</td><td>430.3724920691317</td></tr><tr><td>minimum</td><td>-963.8238092744787</td></tr><tr><td>maximum</td><td>1361.2807628343398</td></tr><tr><td>count</td><td>1000</td></tr></table></p><br /><p><font size="-1">Automatically generated by <a href="https://github.com/dsorokin/aivika-experiment">Aivika Experiment</a></font></p></body></html>
