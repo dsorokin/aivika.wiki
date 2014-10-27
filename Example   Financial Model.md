@@ -23,6 +23,6 @@ via option `-N` if you have a more modern processor.
 When running the simulation with help of the `MainUsingCairo.hs` script, the following output
 HTML pages were received:
 
-* the results of [Single Run] (examples/Financial/experiment/index.html);
+* the results of single run at <examples/Financial/experiment/index.html>;
 
 * the results of [Monte-Carlo Simulation] (examples/Financial/experiment(2)/index.html).
