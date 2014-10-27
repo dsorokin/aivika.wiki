@@ -43,3 +43,7 @@ In my personal opinion the last renderer creates more beautiful charts. Moreover
 # Developing Client Web Application
 
 The Aivika library can also be compiled to JavaScript and then used in a client Web application, for example, to create a flight simulator. See [Compiling Aivika to JavaScript] (Compiling to JavaScript) for some portability notes.
+
+#Consulting
+
+I am ready to consider your offer related to developing new modules or customizing Aivika, or related to developing simulation models. Please contact me at <david.sorokin@gmail.com>.
