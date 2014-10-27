@@ -1,4 +1,3 @@
-
 # Example: Financial Model
 
 The financial model is described in Vensim 5 Modeling Guide, Chapter Financial Modeling and Risk.
@@ -24,6 +23,6 @@ via option `-N` if you have a more modern processor.
 When running the simulation with help of the `MainUsingCairo.hs` script, the following output
 HTML pages were received:
 
-* the results of [Single Run] (examples/Financial/experiment/index.html);
+* the results of [Single Run] (http://examples/Financial/experiment/index.html)  ;
 
 * the results of [Monte-Carlo Simulation] (examples/Financial/experiment(2)/index.html).
