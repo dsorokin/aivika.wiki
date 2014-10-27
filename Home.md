@@ -39,3 +39,7 @@ There is also another renderer that uses the `Chart-cairo` library. Then the ins
 `$ cabal install aivika aivika-experiment aivika-experiment-chart aivika-experiment-diagrams aivika-experiment-cairo`
 
 In my personal opinion the last renderer creates more beautiful charts. Moreover, they have a significantly less size as they can be saved in the PNG format. This renderer consumes less memory and usually works faster, but it depends on the Linux-oriented `cairo` library, which is not ideally suited to OS X and especially MS Windows.
+
+# Developing Client Web Application
+
+The Aivika library can also be compiled to JavaScript and then used in a client Web application, for example, to create a flight simulator. See [Compiling Aivika to JavaScript] (Compiling to JavaScript) for some portability notes.
