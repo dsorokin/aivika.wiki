@@ -1,5 +1,5 @@
 
-# Financial Model
+# Example: Financial Model
 
 The financial model is described in Vensim 5 Modeling Guide, Chapter Financial Modeling and Risk.
 
@@ -8,13 +8,13 @@ for the system of recursive diffential equations to provide the Sensitivity Anal
 
 The files are as follows
 
-* [Model.hs] (Model.hs) defines the simulation model;
+* file [Model.hs] (examples/Financial/Model.hs) defines the simulation model;
 
-* [Experiment.hs] (Experiment.hs) defines the simulation experiment;
+* file [Experiment.hs] (examples/Financial/Experiment.hs) defines the simulation experiment;
 
-* [MainUsingCairo.hs] (MainUsingCairo.hs) runs the simulation using the `Cairo` backend;
+* file [MainUsingCairo.hs] (examples/Financial/MainUsingCairo.hs) runs the simulation using the `Cairo` backend;
 
-* [MainUsingDiagrams.hs] (MainUsingDiagrams.hs) runs the simulation using the `Diagrams` backend.
+* file [MainUsingDiagrams.hs] (examples/Financial/MainUsingDiagrams.hs) runs the simulation using the `Diagrams` backend.
 
 To enable the parallel simulation, you should compile it with option `-threaded` and 
 then pass in other options `+RTS -N2 -RTS` to the executable if you have a dual core 
@@ -24,6 +24,6 @@ via option `-N` if you have a more modern processor.
 When running the simulation with help of the `MainUsingCairo.hs` script, the following output
 HTML pages were received:
 
-* [Single Run] (experiment/index.html);
+* the results of [Single Run] (examples/Financial/experiment/index.html);
 
-* [Monte-Carlo Simulation] (experiment(2)/index.html).
+* the results of [Monte-Carlo Simulation] (examples/Financial/experiment(2)/index.html).
