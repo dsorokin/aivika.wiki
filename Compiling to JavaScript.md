@@ -8,12 +8,8 @@ The simplest one provided by the `SimpleGenerator` data constructor seems to be 
 
 `Uncaught ReferenceError: gettimeofday is not defined`
 
-There are at least two possible solutions.
+There are at least two possible solutions. The first one is the simplest and sufficient for the most of use cases.
 
-If your model does not use the random number generator at all but you must define it in the simulation specs nevertheless, then it is enough to define a fake generator using the `CustomGenerator01` data constructor like this:
+You can define a generator with an initial seed using the `SimpleGeneratorWithSeed` data constructor. It works but the sequence of pseudo-random numbers will be uniquely determined by the seed value specified.
 
-`specs = { .., spcGeneratorType = CustomGenerator01 $ return 0 }`
-
-This is obviously a temporary solution. 
-
-But if your model does need a random number generator then it must be still provided. A possible solution would be to use some JavaScript library and call it from the mentioned `CustomGenerator01` constructor, or write your own in Haskell possibly determined with some specified seed, or use another one that would be compilable to JavaScript.
+Another possible solution is to provide a custom random number generator with help of the `CustomGenerator01` data constructor. Such a generator can be defined in JavaScript or Haskell.
