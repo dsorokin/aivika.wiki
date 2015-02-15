@@ -14,7 +14,7 @@ It has additional packages that allow automating the simulation experiments, sav
 
 The PDF documentation for Aivika v3.1 is available here:
 
-[Aivika version 3: Creating a Simulation Library based on Functional Programming] (pdf/aivika-simulation.pdf)
+[Aivika 3: Creating a Simulation Library based on Functional Programming] (pdf/aivika-simulation.pdf)
 
 # Installation
 
@@ -44,6 +44,10 @@ In my personal opinion the last renderer creates more beautiful charts. Moreover
 
 The Aivika library can also be compiled to JavaScript and then used in a client Web application, for example, to create a flight simulator. See [Compiling Aivika to JavaScript] (Compiling to JavaScript) for some portability notes.
 
-#Consulting
+# Consulting
 
 I am ready to consider your offer related to developing new modules or customizing Aivika, or related to developing simulation models. Please contact me at <david.sorokin@gmail.com>.
+
+# .NET Framework and Mono
+
+Regarding the simulation library, I have an experimental version of similar capabilities but written in F#. It literally means that you can create simulation models in F# and integrate them with the code written in C#. Also it means that you can edit your models in Visual Studio on Microsoft Windows, in Xamarin Studio on OS X and in MonoDevelop on Linux. Please let me know too if you have an interest in .NET version of the Aivika library.
