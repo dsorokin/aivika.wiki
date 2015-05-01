@@ -54,7 +54,7 @@ Regarding the simulation library, I have a working version of similar capabiliti
 
 The .NET version is described in the following PDF document:
 
-[Aivika 3 User Manual: Version for .NET Framework and Mono] (pdf/aivika-user-manual.pdf)
+[Aivika 3 User Guide: Version for .NET Framework and Mono] (pdf/aivika-user-guide.pdf)
 
 Only I note that the Haskell version can do all the described in that document and even can do more, including such things as plotting charts and histograms.
 
