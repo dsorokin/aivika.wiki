@@ -48,9 +48,9 @@ The Aivika library can also be compiled to JavaScript and then used in a client 
 
 I am ready to consider your offer related to developing new modules or customizing Aivika, or related to developing simulation models. Please contact me at <david.sorokin@gmail.com>.
 
-# .NET Framework and Mono
+# Aivika for .NET
 
-Regarding the simulation library, I have a working version of similar capabilities but written in F#. It literally means that you can create simulation models in F# and integrate them with the code written in C#. Also it means that you can edit your models in Visual Studio on Microsoft Windows, in Xamarin Studio on OS X and in MonoDevelop on Linux.
+Regarding the simulation library, I have a working [version] (https://github.com/dsorokin/aivika-fsharp-ce) of similar capabilities but written in F#. It literally means that you can create simulation models in F# and integrate them with the code written in C#. Also it means that you can edit your models in Visual Studio on Microsoft Windows, in Xamarin Studio on OS X and in MonoDevelop on Linux.
 
 The .NET version is described in the following PDF document:
 
