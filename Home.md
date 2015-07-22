@@ -50,6 +50,8 @@ Unfortunately, there can be some strange issues with installation when using GHC
 
 The Aivika library can also be compiled to JavaScript and then used in a client Web application, for example, to create a flight simulator. See [Compiling Aivika to JavaScript] (Compiling to JavaScript) for some portability notes.
 
+Only the corresponded support was disabled in the recent version of Aivika. The `aivika` package must be compiled with flag `__HASTE__` to be translatable to JavaScript.
+
 # Consulting
 
 I am ready to consider your offer related to developing new modules or customizing Aivika, or related to developing simulation models. Please contact me at <david.sorokin@gmail.com>.
