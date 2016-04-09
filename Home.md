@@ -48,22 +48,24 @@ Unfortunately, there can be some strange issues with installation when using GHC
 
 # Developing Client Web Application
 
-The Aivika library can also be compiled to JavaScript and then used in a client Web application, for example, to create a flight simulator. See [Compiling Aivika to JavaScript] (Compiling to JavaScript) for some portability notes.
+The Aivika library can also be compiled to JavaScript and then used in a client Web application, for example, to create a flight simulator.
 
-Only the corresponded support was disabled in the recent version of Aivika. The `aivika` package must be compiled with flag `__HASTE__` to be translatable to JavaScript.
+Earlier I played with *haste* and recently I tested Aivika with *ghcjs*.
 
 # Consulting
 
-I am ready to consider your offer related to developing new modules or customizing Aivika, or related to developing simulation models. Please contact me at <david.sorokin@gmail.com>.
+Please contact me if you need my consulting by any question related to Aivika in particular or simulation in general. I can help to develop the simulation models.
 
 # Aivika for .NET
 
-Regarding the simulation library, I also released [Aivika for .NET] (https://github.com/dsorokin/aivika-fsharp-ce) of similar capabilities but written in F#. It literally means that you can create simulation models in F# and integrate them with the code written in C#. Also it means that you can edit your models in Visual Studio on Microsoft Windows, in Xamarin Studio on OS X and in MonoDevelop on Linux.
+Regarding the simulation library, I also released [Aivika for .NET] (https://github.com/dsorokin/aivika-fsharp-ce) of similar capabilities but written in F#. It literally means that you can create simulation models in F# and integrate them with the code written in C#. You can edit your models in Visual Studio on Microsoft Windows, in Xamarin Studio on OS X and in MonoDevelop on Linux.
 
 The .NET version is described in the following PDF document:
 
 [Aivika 3 User Guide: Version for .NET Framework and Mono] (pdf/aivika-user-guide.pdf)
 
-Only I note that the Haskell version can do all the described in that document and even can do more, including such things as plotting charts and histograms.
+It is worth noting that the Haskell version can do all the described in that document and even can do more, including such things as plotting charts and histograms. The Haskell version is the most complete.
 
-Please let me know too if you have an interest in .NET version of the Aivika library. The feedback is very welcome. In general, please write me if you have any idea.
+# Feedback
+
+The feedback is very welcome.
