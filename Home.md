@@ -9,9 +9,3 @@ Welcome to the Aivika wiki!
 The basic concepts of Aivika is described in the following PDF document:
 
 * [Aivika: Computation-based Modeling and Simulation in Haskell](pdf/aivika.pdf)
-
-# Website
-
-You can find a more full information on the following website:
-
-[http://www.aivikasoft.com](http://www.aivikasoft.com)
